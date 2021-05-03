@@ -1,6 +1,6 @@
 Welcome to the Vibe-Vapor wiki!
 
-The website can be accessed on Heroku through this link [VibeVapor](https://vibevapor.herokuapp.com/)
+The website can be accessed on Heroku through this link [VibeVapor](https://vibevapor.herokuapp.com/).
 
 This site is intended to resemble the website, SoundCloud, as depicted in the following pictures of the home page and profile page. 
 
